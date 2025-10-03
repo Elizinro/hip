@@ -1,0 +1,7 @@
+struct.exe
+a.txt
+tests
+
+*.env
+out
+*.venv
